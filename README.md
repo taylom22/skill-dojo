@@ -74,3 +74,4 @@ Tips for writing a good skill:
 | Skill | What it does |
 |---|---|
 | [new-skill](skills/new-skill/SKILL.md) | Creates a new skill in this repo from the template |
+| [ui-craft](skills/ui-craft/SKILL.md) | Checklist of UI/UX principles (motion, the 12 animation principles, UX laws, focus, speed, ergonomics, forms, state, safety, accessibility) for building and reviewing interfaces |
