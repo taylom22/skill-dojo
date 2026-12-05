@@ -75,3 +75,4 @@ Tips for writing a good skill:
 |---|---|
 | [new-skill](skills/new-skill/SKILL.md) | Creates a new skill in this repo from the template |
 | [ui-craft](skills/ui-craft/SKILL.md) | Checklist of UI/UX principles (motion, the 12 animation principles, UX laws, focus, speed, ergonomics, forms, state, safety, accessibility) for building and reviewing interfaces |
+| [ste](skills/ste/SKILL.md) | Makes Claude write in Simplified Technical English (ASD-STE100): approved words, short sentences, active voice, imperative procedures; also rewrites or checks text for STE |
