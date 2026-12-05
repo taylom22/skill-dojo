@@ -48,6 +48,7 @@ claude plugin install skill-dojo --marketplace taylom22/skill-dojo
 | [ste](skills/ste/SKILL.md) | Makes Claude write in Simplified Technical English (ASD-STE100): approved words, short sentences, active voice, imperative procedures; also rewrites or checks text for STE | `/plugin install ste --marketplace taylom22/skill-dojo` |
 | [icm-architect](skills/icm-architect/SKILL.md) | Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By [Jake Van Clief](https://github.com/RinDig/icm-architect), MIT | `/plugin install icm-architect --marketplace taylom22/skill-dojo` |
 | [online-multiplayer](skills/online-multiplayer/SKILL.md) | Plans and builds online play for a turn-based game: authoritative server, shared rules engine, versioned protocol, per-player hidden info, reconnect and resync, rooms and lobbies, bots for dropped seats, tests | `/plugin install online-multiplayer --marketplace taylom22/skill-dojo` |
+| [maestro](skills/maestro/SKILL.md) | Picks the right skills for a task and runs them in order, so you don't have to remember which skill does what. Best with the full `skill-dojo` install | `/plugin install maestro --marketplace taylom22/skill-dojo` |
 | [new-skill](skills/new-skill/SKILL.md) | Creates a new skill in this repo (or your fork) from the template. Only useful if you keep your own copy of skill-dojo | `/plugin install new-skill --marketplace taylom22/skill-dojo` |
 
 ## Use it in a team project

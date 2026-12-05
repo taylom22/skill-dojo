@@ -15,7 +15,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT AND CC-BY-4.0",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -31,11 +31,26 @@
         "url": "https://github.com/RinDig"
       },
       "license": "MIT",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
         "./skills/icm-architect"
+      ]
+    },
+    {
+      "source": "./",
+      "version": "0.6.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "name": "maestro",
+      "description": "One skill to rule them all: reads every skill-dojo skill, picks the ones that fit your task, and runs them in order.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "skills": [
+        "./skills/maestro"
       ]
     },
     {
@@ -46,7 +61,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -55,7 +70,7 @@
     },
     {
       "source": "./",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "online-multiplayer",
@@ -76,7 +91,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -91,7 +106,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -107,7 +122,7 @@
         "url": "https://github.com/heydamir"
       },
       "license": "CC-BY-4.0",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
