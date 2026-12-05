@@ -1,10 +1,32 @@
 # skill-dojo
 
-A collection of [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills). Install the ones you want, and they work in every project.
+A collection of [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills). Install them once, and they work in every project.
+
+## You only need to remember one: maestro
+
+You don't have to learn what every skill does or pick the right one. Install the full set, then start your request with `/skill-dojo:maestro` (or just say "maestro"):
+
+```
+/skill-dojo:maestro make the settings screen feel less janky
+```
+
+Maestro reads every skill in the collection, picks the ones that fit your task, tells you which it chose, and runs them in the right order. For the request above it might say:
+
+```
+Using: unslop → ui-craft (generic-looking screen, then a UX and motion pass)
+```
+
+If nothing fits, it does the task normally. New skills added here are picked up automatically, so maestro stays the only name you need.
 
 ## Install
 
-Run one line in Claude Code. The skill works in every project after that.
+Run one line in Claude Code. The skills work in every project after that.
+
+**All skills (recommended, and what maestro needs):**
+
+```
+/plugin install skill-dojo --marketplace taylom22/skill-dojo
+```
 
 **One skill:**
 
@@ -12,13 +34,7 @@ Run one line in Claude Code. The skill works in every project after that.
 /plugin install ui-craft --marketplace taylom22/skill-dojo
 ```
 
-Change `ui-craft` to the name of any skill in the table below.
-
-**All skills:**
-
-```
-/plugin install skill-dojo --marketplace taylom22/skill-dojo
-```
+Change `ui-craft` to the name of any skill in the table below. Maestro installed on its own can only use the skills you also installed.
 
 Install the full set **or** individual skills, not both, or a skill will load twice.
 
@@ -50,12 +66,12 @@ claude plugin update skill-dojo@skill-dojo
 
 | Skill | What it does | Install |
 |---|---|---|
+| [maestro](skills/maestro/SKILL.md) | **Start here.** Picks the right skills for your task and runs them in order, so you never have to remember which skill does what. Best with the full `skill-dojo` install | `/plugin install maestro --marketplace taylom22/skill-dojo` |
 | [ui-craft](skills/ui-craft/SKILL.md) | Checklist of UI/UX principles (motion, the 12 animation principles, UX laws, focus, speed, ergonomics, forms, state, safety, accessibility) for building and reviewing interfaces | `/plugin install ui-craft --marketplace taylom22/skill-dojo` |
 | [unslop](skills/unslop/SKILL.md) | Turns vibecoded, AI-looking UI into a designed interface: picks a direction, then fixes spacing, color, icons, copy, type, layout, visuals and motion. By [Damir Sokolovsky](https://github.com/heydamir/unslop), CC BY 4.0 | `/plugin install unslop --marketplace taylom22/skill-dojo` |
 | [ste](skills/ste/SKILL.md) | Makes Claude write in Simplified Technical English (ASD-STE100): approved words, short sentences, active voice, imperative procedures; also rewrites or checks text for STE | `/plugin install ste --marketplace taylom22/skill-dojo` |
 | [icm-architect](skills/icm-architect/SKILL.md) | Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By [Jake Van Clief](https://github.com/RinDig/icm-architect), MIT | `/plugin install icm-architect --marketplace taylom22/skill-dojo` |
 | [online-multiplayer](skills/online-multiplayer/SKILL.md) | Plans and builds online play for a turn-based game: authoritative server, shared rules engine, versioned protocol, per-player hidden info, reconnect and resync, rooms and lobbies, bots for dropped seats, tests | `/plugin install online-multiplayer --marketplace taylom22/skill-dojo` |
-| [maestro](skills/maestro/SKILL.md) | Picks the right skills for a task and runs them in order, so you don't have to remember which skill does what. Best with the full `skill-dojo` install | `/plugin install maestro --marketplace taylom22/skill-dojo` |
 | [new-skill](skills/new-skill/SKILL.md) | Creates a new skill in this repo (or your fork) from the template. Only useful if you keep your own copy of skill-dojo | `/plugin install new-skill --marketplace taylom22/skill-dojo` |
 
 ## Use it in a team project
