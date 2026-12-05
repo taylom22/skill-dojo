@@ -35,7 +35,14 @@ claude plugin install skill-dojo --marketplace taylom22/skill-dojo
 /plugin install ui-craft@skill-dojo
 ```
 
-**Get updates:** `/plugin marketplace update skill-dojo`. Browse everything with `/plugin`.
+**Get updates:** `/plugin marketplace update skill-dojo`, then start a new session. Browse everything with `/plugin`.
+
+If `/plugin` doesn't work, update from a terminal instead (use the name of each skill you installed, or `skill-dojo` for the full set), then start a new session:
+
+```bash
+claude plugin marketplace update skill-dojo
+claude plugin update skill-dojo@skill-dojo
+```
 
 **Don't use Claude Code plugins?** Each skill is a self-contained folder. Copy `skills/<name>/` into `~/.claude/skills/` (or into the skills folder of any agent that reads `SKILL.md`).
 
