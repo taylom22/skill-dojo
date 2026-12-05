@@ -25,9 +25,10 @@
     {
       "name": "icm-architect",
       "source": "./",
-      "description": "Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By Jake Van Clief.",
+      "description": "Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By Jake Van Clief (github.com/RinDig/icm-architect).",
       "author": {
-        "name": "Jake Van Clief"
+        "name": "Jake Van Clief",
+        "url": "https://github.com/RinDig"
       },
       "license": "MIT",
       "version": "0.5.0",
