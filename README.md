@@ -22,6 +22,12 @@ Change `ui-craft` to the name of any skill in the table below.
 
 Install the full set **or** individual skills, not both, or a skill will load twice.
 
+**If `/plugin` doesn't work** (for example in the Claude desktop app), run the same thing from a terminal, then start a new Claude Code session:
+
+```bash
+claude plugin install skill-dojo --marketplace taylom22/skill-dojo
+```
+
 **Older Claude Code (before 2.1.275):** add the marketplace first, then install:
 
 ```
