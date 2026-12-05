@@ -37,7 +37,7 @@ Each skill gets linked into `~/.claude/skills/`, so it works in every project, a
 In Claude Code:
 
 ```
-/plugin marketplace add <github-user>/skill-dojo
+/plugin marketplace add taylom22/skill-dojo
 /plugin install skill-dojo@skill-dojo
 ```
 
@@ -46,7 +46,7 @@ Skills show up with the namespace `skill-dojo:<name>`. To pull new changes, run 
 ```json
 {
   "extraKnownMarketplaces": {
-    "skill-dojo": { "source": { "source": "github", "repo": "<github-user>/skill-dojo" } }
+    "skill-dojo": { "source": { "source": "github", "repo": "taylom22/skill-dojo" } }
   },
   "enabledPlugins": { "skill-dojo@skill-dojo": true }
 }
