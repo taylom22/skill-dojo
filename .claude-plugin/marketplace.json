@@ -53,6 +53,21 @@
       ]
     },
     {
+      "source": "./",
+      "version": "0.4.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "name": "online-multiplayer",
+      "description": "Builds online multiplayer for turn-based games: authoritative server, shared rules engine, versioned protocol, redacted per-seat views, reconnect, rooms, bots and tests.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "skills": [
+        "./skills/online-multiplayer"
+      ]
+    },
+    {
       "name": "ste",
       "source": "./",
       "description": "Makes Claude write in Simplified Technical English (ASD-STE100), and rewrites or checks text for STE.",
