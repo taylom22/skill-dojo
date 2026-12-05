@@ -1,14 +1,102 @@
 {
   "name": "skill-dojo",
-  "owner": { "name": "Mason Taylor" },
+  "owner": {
+    "name": "Mason Taylor"
+  },
   "metadata": {
-    "description": "Personal Claude Code skills marketplace."
+    "description": "Mason Taylor's Claude Code skills. Install one skill at a time, or all of them with the skill-dojo plugin."
   },
   "plugins": [
     {
       "name": "skill-dojo",
       "source": "./",
-      "description": "All skills in this repo, bundled as one plugin."
+      "description": "All skills in this repo, in one plugin.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT AND CC-BY-4.0",
+      "version": "0.3.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "icm-architect",
+      "source": "./",
+      "description": "Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By Jake Van Clief.",
+      "author": {
+        "name": "Jake Van Clief"
+      },
+      "license": "MIT",
+      "version": "0.3.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "skills": [
+        "./skills/icm-architect"
+      ]
+    },
+    {
+      "name": "new-skill",
+      "source": "./",
+      "description": "Creates a new skill in a skill-dojo repo (this one or your fork) from the template.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "version": "0.3.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "skills": [
+        "./skills/new-skill"
+      ]
+    },
+    {
+      "name": "ste",
+      "source": "./",
+      "description": "Makes Claude write in Simplified Technical English (ASD-STE100), and rewrites or checks text for STE.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "version": "0.3.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "skills": [
+        "./skills/ste"
+      ]
+    },
+    {
+      "name": "ui-craft",
+      "source": "./",
+      "description": "A checklist of UI/UX principles (motion, UX laws, focus, forms, state, accessibility) for building and reviewing interfaces.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "version": "0.3.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "skills": [
+        "./skills/ui-craft"
+      ]
+    },
+    {
+      "name": "unslop",
+      "source": "./",
+      "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. By Damir Sokolovsky (github.com/heydamir/unslop).",
+      "author": {
+        "name": "Damir Sokolovsky",
+        "url": "https://github.com/heydamir"
+      },
+      "license": "CC-BY-4.0",
+      "version": "0.3.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "skills": [
+        "./skills/unslop"
+      ]
     }
   ]
 }

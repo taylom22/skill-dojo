@@ -1,13 +1,68 @@
 # skill-dojo
 
-My personal [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills), kept in one repo and used in all my projects.
+A collection of [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills). Install the ones you want, and they work in every project.
 
-## Layout
+## Install
+
+Run one line in Claude Code. The skill works in every project after that.
+
+**One skill:**
+
+```
+/plugin install ui-craft --marketplace taylom22/skill-dojo
+```
+
+Change `ui-craft` to the name of any skill in the table below.
+
+**All skills:**
+
+```
+/plugin install skill-dojo --marketplace taylom22/skill-dojo
+```
+
+Install the full set **or** individual skills, not both, or a skill will load twice.
+
+**Older Claude Code (before 2.1.275):** add the marketplace first, then install:
+
+```
+/plugin marketplace add taylom22/skill-dojo
+/plugin install ui-craft@skill-dojo
+```
+
+**Get updates:** `/plugin marketplace update skill-dojo`. Browse everything with `/plugin`.
+
+**Don't use Claude Code plugins?** Each skill is a self-contained folder. Copy `skills/<name>/` into `~/.claude/skills/` (or into the skills folder of any agent that reads `SKILL.md`).
+
+## Skills
+
+| Skill | What it does | Install |
+|---|---|---|
+| [ui-craft](skills/ui-craft/SKILL.md) | Checklist of UI/UX principles (motion, the 12 animation principles, UX laws, focus, speed, ergonomics, forms, state, safety, accessibility) for building and reviewing interfaces | `/plugin install ui-craft --marketplace taylom22/skill-dojo` |
+| [unslop](skills/unslop/SKILL.md) | Turns vibecoded, AI-looking UI into a designed interface: picks a direction, then fixes spacing, color, icons, copy, type, layout, visuals and motion. By [Damir Sokolovsky](https://github.com/heydamir/unslop), CC BY 4.0 | `/plugin install unslop --marketplace taylom22/skill-dojo` |
+| [ste](skills/ste/SKILL.md) | Makes Claude write in Simplified Technical English (ASD-STE100): approved words, short sentences, active voice, imperative procedures; also rewrites or checks text for STE | `/plugin install ste --marketplace taylom22/skill-dojo` |
+| [icm-architect](skills/icm-architect/SKILL.md) | Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By Jake Van Clief, MIT | `/plugin install icm-architect --marketplace taylom22/skill-dojo` |
+| [new-skill](skills/new-skill/SKILL.md) | Creates a new skill in this repo (or your fork) from the template. Only useful if you keep your own copy of skill-dojo | `/plugin install new-skill --marketplace taylom22/skill-dojo` |
+
+## Use it in a team project
+
+To have Claude Code offer these skills to everyone who opens a project, add this to the project's `.claude/settings.json`:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "skill-dojo": { "source": { "source": "github", "repo": "taylom22/skill-dojo" } }
+  },
+  "enabledPlugins": { "ui-craft@skill-dojo": true }
+}
+```
+
+## Make your own
+
+Fork this repo to start your own collection with the same tooling. Replace `taylom22` with your GitHub username in this README and in `.claude-plugin/marketplace.json`.
 
 ```
 .claude-plugin/
-  plugin.json         # the repo is one plugin: "skill-dojo"
-  marketplace.json    # ...and its own marketplace, so it installs with /plugin
+  marketplace.json    # one plugin per skill, plus "skill-dojo" with all of them
 skills/
   <skill-name>/
     SKILL.md          # required: frontmatter (name, description) + instructions
@@ -15,64 +70,38 @@ skills/
     scripts/          # optional: helper scripts the skill calls
 templates/skill/      # starting point for new skills
 scripts/
-  new-skill.sh        # scaffold a skill:   scripts/new-skill.sh my-skill
-  validate.sh         # check every SKILL.md (also runs in CI)
+  new-skill.sh        # scaffold a skill and its marketplace entry
+  validate.sh         # check every skill and the marketplace (also runs in CI)
   link.sh             # symlink skills into ~/.claude/skills
 ```
 
-## Using the skills
-
-Pick **one** of these two options. Don't use both, or each skill will load twice.
-
-### Option A: symlink (best on the machine where you edit skills)
-
-```bash
-scripts/link.sh
-```
-
-Each skill gets linked into `~/.claude/skills/`, so it works in every project, and edits here take effect right away. Run it again after you add a skill. Undo with `scripts/link.sh --unlink`.
-
-### Option B: plugin marketplace (best for other machines and teammates)
-
-In Claude Code:
-
-```
-/plugin marketplace add taylom22/skill-dojo
-/plugin install skill-dojo@skill-dojo
-```
-
-Skills show up with the namespace `skill-dojo:<name>`. To pull new changes, run `/plugin marketplace update skill-dojo`. To make a project ask its collaborators to install the plugin, add this to that project's `.claude/settings.json`:
-
-```json
-{
-  "extraKnownMarketplaces": {
-    "skill-dojo": { "source": { "source": "github", "repo": "taylom22/skill-dojo" } }
-  },
-  "enabledPlugins": { "skill-dojo@skill-dojo": true }
-}
-```
-
-## Adding a skill
+**Add a skill:**
 
 ```bash
 scripts/new-skill.sh my-skill
 ```
 
+Then write the `SKILL.md`, replace the TODO description in `.claude-plugin/marketplace.json`, add a row to the table above, and check:
+
 ```bash
 scripts/validate.sh
 ```
 
-Or just ask Claude to "create a new skill for X". The included `new-skill` skill handles it.
+Or ask Claude to "create a new skill for X". The `new-skill` skill does all of this.
 
-Tips for writing a good skill:
+**Tips for a good skill:**
 - The `description` decides when Claude loads the skill. Say what it does **and** when to use it, with concrete trigger words.
 - Keep `SKILL.md` short. Put long reference material in sibling files and link to them.
 - `name` must be kebab-case and match the folder name.
 
-## Skills
+**Working on skills locally:** on the machine where you edit skills, link them instead of installing the plugin, so edits take effect right away:
 
-| Skill | What it does |
-|---|---|
-| [new-skill](skills/new-skill/SKILL.md) | Creates a new skill in this repo from the template |
-| [ui-craft](skills/ui-craft/SKILL.md) | Checklist of UI/UX principles (motion, the 12 animation principles, UX laws, focus, speed, ergonomics, forms, state, safety, accessibility) for building and reviewing interfaces |
-| [ste](skills/ste/SKILL.md) | Makes Claude write in Simplified Technical English (ASD-STE100): approved words, short sentences, active voice, imperative procedures; also rewrites or checks text for STE |
+```bash
+scripts/link.sh
+```
+
+Run it again after you add a skill. Undo with `scripts/link.sh --unlink`. Don't link and install the plugin on the same machine, or each skill loads twice.
+
+## License
+
+MIT, except skills that include their own `LICENSE` file, which keep it. See [LICENSE](LICENSE).
