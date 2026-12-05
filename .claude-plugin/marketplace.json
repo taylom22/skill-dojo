@@ -1,0 +1,14 @@
+{
+  "name": "skill-dojo",
+  "owner": { "name": "Mason Taylor" },
+  "metadata": {
+    "description": "Personal Claude Code skills marketplace."
+  },
+  "plugins": [
+    {
+      "name": "skill-dojo",
+      "source": "./",
+      "description": "All skills in this repo, bundled as one plugin."
+    }
+  ]
+}
