@@ -15,7 +15,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT AND CC-BY-4.0",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -24,7 +24,7 @@
     },
     {
       "source": "./",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "frugal-fleet",
@@ -46,7 +46,7 @@
         "url": "https://github.com/RinDig"
       },
       "license": "MIT",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -55,7 +55,7 @@
     },
     {
       "source": "./",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "maestro",
@@ -76,7 +76,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -85,7 +85,7 @@
     },
     {
       "source": "./",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "online-multiplayer",
@@ -106,7 +106,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -116,12 +116,12 @@
     {
       "name": "ui-craft",
       "source": "./",
-      "description": "A checklist of UI/UX principles (motion, UX laws, focus, forms, state, accessibility) for building and reviewing interfaces.",
+      "description": "A checklist of UI/UX principles (motion, UX laws and psychology, focus, spacing, depth, color, forms, state, accessibility) for building and reviewing interfaces.",
       "author": {
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -137,7 +137,7 @@
         "url": "https://github.com/heydamir"
       },
       "license": "CC-BY-4.0",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
