@@ -26,7 +26,7 @@ context (object constancy).
 - Card → detail view: expand the card into the page (shared-element transition).
 - Button → loading → done: the same button changes width and content.
 - Web: View Transitions API (`view-transition-name`), FLIP technique, or
-  Framer Motion `layout` / `layoutId`. SwiftUI: `matchedGeometryEffect`.
+  Motion `layout` / `layoutId`. SwiftUI: `matchedGeometryEffect`.
   Compose: `SharedTransitionLayout`.
 - Animate `transform` and `opacity`, not `width/height/top`, for smoothness;
   use FLIP to fake size changes with transforms.
@@ -166,7 +166,7 @@ leads it through them in order.
 keeps motion consistent and easy to change.
 **How:** Design the start and end state (and at most one middle key, e.g. an
 overshoot), then animate between them with a transition, keyframes or a
-spring. State-driven animation (CSS transitions on class change, Framer Motion
+spring. State-driven animation (CSS transitions on class change, Motion
 `animate`, SwiftUI `withAnimation`) is pose to pose by nature. Make it
 interruptible: a second input re-targets from the current position instead of
 waiting or jumping.
@@ -247,7 +247,7 @@ differently, which shows as a shake or a 1 px jump.
   layer before, during and after the motion.
 - Use it only where needed. Each layer costs memory, and it can make text
   softer, so never apply it to everything.
-- In Framer Motion, the `x`, `y` and `scale` shorthands may run on the main
+- In Motion, the `x`, `y` and `scale` shorthands may run on the main
   thread. Animate the full `transform` string if they stutter under load.
 - If it still shakes, look for layout changes or JavaScript work during the
   animation in the devtools performance panel.

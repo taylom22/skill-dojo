@@ -1,6 +1,6 @@
 ---
 name: ui-craft
-description: Applies a checklist of UI/UX principles (motion and feedback, the 12 principles of animation adapted for UI, focus and hierarchy, visual system rules for spacing, corner radius, shadows, dark-mode surfaces and color balance, speed, UX laws like Fitts, Hick, Miller, Tesler, Postel, Jakob and Doherty, Gestalt grouping, cognitive load, defaults, motivation, forms and errors, navigation and state, safety, readability, accessibility) when building, reviewing or polishing an interface. Use when the user asks to design, build, critique, audit or improve a UI, screen, component, form, flow, onboarding, animation, transition or micro-interaction, or asks why something "feels off", janky, stiff, confusing or slow. Works for web, iOS, Android and desktop.
+description: Applies a checklist of UI/UX principles (motion and feedback, the 12 principles of animation adapted for UI, focus and hierarchy, visual system rules for spacing, corner radius, shadows, dark-mode surfaces and color balance, speed, UX laws like Fitts, Hick, Miller, Tesler, Postel, Jakob and Doherty, Gestalt grouping, cognitive load, defaults, motivation, forms and errors, navigation and state, safety, readability, accessibility) when building, reviewing or polishing an interface, and suggests component, chart and animation libraries. Use when the user asks to design, build, critique, audit or improve a UI, screen, component, form, flow, onboarding, animation, transition or micro-interaction, asks which UI or animation library to use, or asks why something "feels off", janky, stiff, confusing or slow. Works for web, iOS, Android and desktop.
 ---
 
 # UI Craft
@@ -16,6 +16,8 @@ section; the file is long.
 - **Building:** before writing UI code, scan the groups that apply to the
   screen (a form → Forms; a list → Navigation & state; any styling → Visual
   system; onboarding, settings or pricing → Choices and Motivation; any motion → Motion and Animation craft). Bake the rules in; don't bolt them on later.
+- **Choosing a library:** when the work needs components, charts or animation
+  code, read [tools.md](tools.md) for vetted options, licenses and how to pick.
 - **Reviewing:** go group by group. Report each finding as
   *rule → what's wrong → concrete fix*, worst first. Skip rules that pass.
 - **Judgment over dogma:** rules can conflict (exaggerated feedback vs.
