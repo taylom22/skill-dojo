@@ -14,8 +14,8 @@
       "author": {
         "name": "Mason Taylor"
       },
-      "license": "MIT AND CC-BY-4.0",
-      "version": "0.7.2",
+      "license": "MIT AND CC-BY-4.0 AND CC0-1.0",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -24,7 +24,23 @@
     },
     {
       "source": "./",
-      "version": "0.7.2",
+      "version": "0.8.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "name": "brag",
+      "description": "Turns your project into a short, shareable launch video with music, motion and share copy. By Shunit Haviv Hakimi (github.com/latent-spaces/brag).",
+      "author": {
+        "name": "Shunit Haviv Hakimi",
+        "url": "https://github.com/latent-spaces"
+      },
+      "license": "MIT AND CC-BY-4.0 AND CC0-1.0",
+      "skills": [
+        "./skills/brag"
+      ]
+    },
+    {
+      "source": "./",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "frugal-fleet",
@@ -46,7 +62,7 @@
         "url": "https://github.com/RinDig"
       },
       "license": "MIT",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -55,7 +71,7 @@
     },
     {
       "source": "./",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "maestro",
@@ -76,7 +92,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -85,7 +101,7 @@
     },
     {
       "source": "./",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "online-multiplayer",
@@ -106,7 +122,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -121,7 +137,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -137,7 +153,7 @@
         "url": "https://github.com/heydamir"
       },
       "license": "CC-BY-4.0",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
