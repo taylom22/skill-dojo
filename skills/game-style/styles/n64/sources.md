@@ -13,13 +13,19 @@ Read in December 2026.
 - Output sample rates: [Nintendo's audio guide](https://ultra64.ca/files/documentation/online-manuals/man-v5-1/kantan/step2/3/3_4.htm). Sample compression (9 bytes per 16 samples): [Skelly64, VADPCM](https://depp.github.io/skelly64/vadpcm).
 - Separate players for effects and MIDI music, samples with key maps and envelopes, banks made per game: [Audio library overview](https://ultra64.ca/files/documentation/online-manuals/man-v5-1/pro-man/pro20/20-01.htm). Voice cost (roughly 1% of the signal processor each at 44.1 kHz), separate banks for effects and music: [Audio guidelines](https://ultra64.ca/files/documentation/online-manuals/man-v5-1/pro-man/pro20/20-02.htm).
 
+- Fist and foot growth, double blink, crushed shape: [Super Mario 64 decompilation](https://github.com/n64decomp/sm64), `src/game/mario_misc.c` and `mario.c`. Swapped eyes and hands: `actors/mario/geo.inc.c`. Rotation-only joints: [Fast64 notes](https://fast64.readthedocs.io/en/latest/sm64/animations/engine.html).
+- Link's 21 limbs, and face state stored per frame: [CloudModding](https://wiki.cloudmodding.com/oot/Animation_Format). Plain blending between animations: [Ocarina of Time decompilation](https://github.com/zeldaret/oot/blob/main/src/code/z_skelanime.c).
+
 ## Developers
+- Motion capture tried and dropped, 193 patterns out of nearly 250: [the Super Mario 64 interviews](https://shmuplations.com/mario64/). Limited capture and mixed body halves in *Ocarina of Time*: [1998 interview](https://glitterberri.com/ocarina-of-time/1101-interviews/animation/) (fan translation).
 - Movement room, forgiving jumps, sculpted levels, enemy counts, hand animation: [1996 Super Mario 64 interviews](https://shmuplations.com/mario64/) (fan translation).
 - Vertex colour over real-time light, small dense worlds, warps, small scope: [Cavern of Dreams](https://mcvuk.com/?p=226674).
 - Retro without strict emulation, the line to the ground: [Celeste 64](https://www.gamedeveloper.com/design/celeste-64-interview).
 - Cut-up samples and random syllables: [Grant Kirkhope interview](https://gameinformer.com/b/features/archive/2017/04/11/from-goldeneye-to-yooka-laylee--composer-grant-kirkhope-reflects-on-his-storied-career).
 
 ## Measured or observed by fans (approximate)
+- Hit stop in the first Smash Bros.: [SmashWiki](https://ssbwiki.com/Hitlag). We worked out 6 and 10 frames from its formula for 3% and 15% damage, outside Japan.
+- Frame rates of 30 or lower are widely reported. No developer source was found. How Rare's games bent their models, and how impact effects were drawn, wasn't confirmed either, so the effect advice is ours.
 - Commercial sample CDs and synths behind one game's instruments: [Ocarina of Time instruments](https://sonicatlas.co/zelda-ocarina-of-time-instruments/). It warns that those libraries may not be cleared for commercial use.
 - Banjo-Kazooie's tracks per area: [Nicholas Singer](https://www.nicholassinger.com/blog/banjo-kazooie-and-the-era-of-n64-midi) and [Wikipedia](https://en.wikipedia.org/wiki/Banjo-Kazooie_(video_game)). Seen in search summaries only, not read in full.
 - Triangle counts: [polygon chart from model rips](https://www.oocities.org/zeldaadungeon2000/polygonchart.html). Other counts differ, partly from what is included.

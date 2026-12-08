@@ -1,4 +1,4 @@
-# N64 design: movement, levels, animation, UI
+# N64 design: movement, levels, UI
 
 The look sets an expectation about play. These come from developer interviews where noted
 in [sources.md](sources.md); the rest is this pack's advice.
@@ -37,12 +37,7 @@ in [sources.md](sources.md); the rest is this pack's advice.
   and focused.
 
 ## Animation
-- Strong key poses, quick changes, clear wind-up. Exaggerate: at 240 lines, subtle acting
-  disappears.
-- Cheat for the camera. If a pose reads well but is physically wrong, keep it.
-- Add a short animation for everything: landing, skidding, idling, looking at things.
-- Use smooth playback. Choppy stepped animation is a different style.
-- Squash and stretch whole rigid parts by scaling them.
+Strong poses, quick changes, and a small move for everything: see [animation.md](animation.md).
 
 ## UI
 - Chunky, colourful, few elements: icon + number beats a bar with labels.

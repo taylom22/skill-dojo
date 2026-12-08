@@ -13,6 +13,10 @@ The five to eight traits that carry the style, most important first.
 Resolution, textures, triangles, colours, sound. Mark each as documented, measured or a
 starting point.
 
+## How things move
+Pose rate, blending, stretch, exaggeration, smears, impacts and effects. Use the table in
+`animation.md`, "What a style decides".
+
 ## Keep, modernise, skip
 What to keep for the feeling, what players now expect, and what was never part of it.
 

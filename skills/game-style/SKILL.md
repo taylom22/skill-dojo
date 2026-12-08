@@ -1,6 +1,6 @@
 ---
 name: game-style
-description: Designs and builds games and game assets in a specific era or art style, using style packs that hold the principles, budgets, shaders and workflow for each look. Ships with a Nintendo 64 pack (low-poly models, tiny filtered textures, vertex-colour lighting, fog, soft low-res output, camera, level and animation design, and building a fitting soundfont, music and sound effects) and a template for adding more, such as PS1, Dreamcast or Game Boy. Use when the user wants a game, level, character, prop, texture, shader, UI, soundfont, music or sound effect in an N64, retro 3D, 64-bit or other era style, asks how to get that look or sound in Godot, Unity, Unreal, three.js or Blender, asks why something doesn't look or sound authentic, or wants to add a new style pack.
+description: Designs and builds games and game assets in a specific era or art style, using style packs that hold the principles, budgets, shaders and workflow for each look. Ships with a Nintendo 64 pack (low-poly models, tiny filtered textures, vertex-colour lighting, fog, soft low-res output, animation, camera and level design, and building a soundfont, music and sound effects), a template for adding more, and an animation guide for any style (anticipation, overshoot, squash and stretch, follow-through, smears, hit stop, impact frames, springs). Use when the user wants a game, level, character, prop, texture, shader, UI, soundfont, music or sound effect in an N64, PS1, retro 3D or other era style, wants to animate or add juice to a game, asks why a move feels stiff, floaty or weak, asks how to get that look or sound in Godot, Unity, Unreal, three.js or Blender, asks why something doesn't look or sound authentic, or wants to add a new style pack.
 ---
 
 # Game Style
@@ -44,6 +44,15 @@ also use the `game-design` skill if it is installed. The pack's budgets and look
 
 For a single asset or a quick question, do steps 1, 2 and 7 and skip the rest.
 
+## Animation
+
+How things move matters as much as how they look. For any character, object or effect that moves:
+- [animation.md](animation.md): anticipation, timing, overshoot, squash and stretch, follow-through, arcs, smears,
+  hit stop, impact frames, springs, and what a style has to decide.
+- [animation-workflow.md](animation-workflow.md): planning poses, movement sets, blending, sprites, scripting
+  animation, and checking it from frame sheets.
+- the pack's own `animation.md`, if it has one, for how far to push each idea.
+
 ## Principles for any style
 
 - **Limits made the look.** Learn what the hardware couldn't do and what artists did
@@ -76,6 +85,10 @@ the project, edit it and pass that path.
 - **Bake light into vertex colours** (needs Blender): sun, sky, bounce, shadows and
   ambient occlusion.
   `blender -b --python-exit-code 1 -P scripts/bake_vertex_light.py -- in.glb out.glb`
+- **See an animation as a sheet of frames** (needs Blender), with notes on timing, loops and overlap. It also tiles
+  frames captured from a running game.
+  `blender -b --python-exit-code 1 -P scripts/anim_sheet.py -- in.glb sheet.png --action Run`
+- **Squash, springs and hit stop for Godot 4:** copy [motion_feel.gd](godot/motion_feel.gd) into the project.
 - **Prepare a sound** (needs uv): mono, lower rate, trimmed and compressed. `--loop` finds
   loop points.
   `uv run scripts/sound.py prep in.wav out.wav --profile styles/n64/profile.json`

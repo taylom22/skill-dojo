@@ -91,7 +91,7 @@ Resolution: 320x240, or 426x240 for widescreen.
 | Fog that doesn't match the sky | Use the same colour at the horizon |
 | Sharp, nearest-neighbour upscaling | Scale smoothly |
 | Film-like tone mapping | Linear tone mapping; pick colours directly |
-| Everything moves stiffly | Strong poses, squash, overshoot; see design.md |
+| Everything moves stiffly | Strong poses, squash, overshoot; see animation.md |
 
 ## Checks
 - [ ] Textures off: does the scene still look lit and appealing? (Vertex colour works.)
@@ -105,6 +105,7 @@ Resolution: 320x240, or 426x240 for widescreen.
 ## More
 - [art.md](art.md): modelling, vertex colour, textures, characters, effects.
 - [rendering.md](rendering.md): the image pipeline, and setup for each engine.
-- [design.md](design.md): movement, camera, levels, animation and UI.
+- [design.md](design.md): movement, camera, levels and UI.
+- [animation.md](animation.md): how N64 characters moved, squashed, hit and blinked.
 - [audio.md](audio.md): building a soundfont, writing music, sound effects and voices.
 - [sources.md](sources.md): where the facts come from, and how sure they are.

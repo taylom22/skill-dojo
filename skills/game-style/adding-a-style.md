@@ -12,7 +12,7 @@ A pack is a folder, `styles/<kebab-name>/`. Start by copying `styles/_template/`
 4. **Explain each trait as cause → what artists did → how to do it now.** The middle
    part is what most recreations miss.
 5. **Write `STYLE.md`** (under about 150 lines) with the template's headings. Move long
-   material to sibling files, such as `art.md`, `rendering.md`, `design.md` and `audio.md`.
+   material to sibling files, such as `art.md`, `rendering.md`, `design.md`, `animation.md` and `audio.md`.
 6. **Write `profile.json`** if the style has measurable limits. The scripts read:
    - `texture`: `power_of_two`, `max_side`, `mipmap_factor`, `channel_bits`,
      `default_format`, and `formats` with `bits`, `max_texels`, `alpha`

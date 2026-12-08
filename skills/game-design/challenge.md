@@ -27,6 +27,7 @@ It should feel like skill, not like help. Use the same kindness for attack chain
 **Make it land.** Layer sound, a short pause on impact, knockback, particles and a small camera kick.
 Add them one at a time, scale them with the event's importance, and stop before they hide the action.
 Offer options to reduce shake and flashing. Effects can't rescue a dull action; test with them off.
+For poses, hit stop, squash and impact frames in depth, use the `game-style` skill's animation guide if it is installed.
 
 **Commit.** Interesting moves cost something: time, position or a resource. Shovel Knight's downward
 stab is powerful because you give up some control to use it.

@@ -15,7 +15,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT AND CC-BY-4.0 AND CC0-1.0",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -24,7 +24,7 @@
     },
     {
       "source": "./",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "brag",
@@ -40,7 +40,7 @@
     },
     {
       "source": "./",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "frugal-fleet",
@@ -55,7 +55,7 @@
     },
     {
       "source": "./",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "game-design",
@@ -70,11 +70,11 @@
     },
     {
       "source": "./",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "game-style",
-      "description": "Designs and builds games and assets in an era or art style using style packs. Ships with a Nintendo 64 pack: principles, budgets, Godot shaders, texture and vertex-light tools, guidance and tools for building a soundfont, music and sound effects, and a template for adding more styles.",
+      "description": "Designs and builds games and assets in an era or art style using style packs. Ships with a Nintendo 64 pack: principles, budgets, Godot shaders, texture and vertex-light tools, guidance and tools for building a soundfont, music and sound effects, a template for adding more styles, and an animation guide with tools for any style.",
       "author": {
         "name": "Mason Taylor"
       },
@@ -92,7 +92,7 @@
         "url": "https://github.com/RinDig"
       },
       "license": "MIT",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -101,7 +101,7 @@
     },
     {
       "source": "./",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "maestro",
@@ -122,7 +122,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -131,7 +131,7 @@
     },
     {
       "source": "./",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "online-multiplayer",
@@ -152,7 +152,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -167,7 +167,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -183,7 +183,7 @@
         "url": "https://github.com/heydamir"
       },
       "license": "CC-BY-4.0",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
