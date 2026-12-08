@@ -1,0 +1,34 @@
+{
+  "name": "n64",
+  "texture": {
+    "power_of_two": true,
+    "max_side": 128,
+    "max_bytes": 4096,
+    "mipmap_factor": 0.5,
+    "channel_bits": 5,
+    "default_format": "ci4",
+    "formats": {
+      "rgba32": {"bits": 32, "max_texels": 1024, "alpha": "full", "channel_bits": 8},
+      "rgba16": {"bits": 16, "max_texels": 2048, "alpha": "cutout"},
+      "ci8": {"bits": 8, "max_texels": 2048, "colors": 256, "alpha": "cutout"},
+      "ci4": {"bits": 4, "max_texels": 4096, "colors": 16, "alpha": "cutout"},
+      "ia8": {"bits": 8, "max_texels": 4096, "gray": 16, "alpha_levels": 16, "alpha": "full"},
+      "i8": {"bits": 8, "max_texels": 4096, "gray": 256, "alpha": "none"},
+      "i4": {"bits": 4, "max_texels": 8192, "gray": 16, "alpha": "none"}
+    }
+  },
+  "audio": {
+    "sample_rate": 22050,
+    "output_rate": 32000,
+    "max_sample_seconds": 2.0,
+    "max_voices": 24,
+    "bank_kb": 512
+  },
+  "models": {
+    "hero": {"max_triangles": 800},
+    "npc": {"max_triangles": 500},
+    "enemy": {"max_triangles": 300},
+    "prop": {"max_triangles": 100},
+    "level": {"max_triangles": 4000, "needs_vertex_color": true}
+  }
+}

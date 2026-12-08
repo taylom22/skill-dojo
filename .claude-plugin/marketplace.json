@@ -15,7 +15,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT AND CC-BY-4.0 AND CC0-1.0",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -24,7 +24,7 @@
     },
     {
       "source": "./",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "brag",
@@ -40,7 +40,7 @@
     },
     {
       "source": "./",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "frugal-fleet",
@@ -54,6 +54,21 @@
       ]
     },
     {
+      "source": "./",
+      "version": "0.9.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "name": "game-style",
+      "description": "Designs and builds games and assets in an era or art style using style packs. Ships with a Nintendo 64 pack: principles, budgets, Godot shaders, texture and vertex-light tools, guidance and tools for building a soundfont, music and sound effects, and a template for adding more styles.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "skills": [
+        "./skills/game-style"
+      ]
+    },
+    {
       "name": "icm-architect",
       "source": "./",
       "description": "Designs a process or body of knowledge into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo or vault into one. By Jake Van Clief (github.com/RinDig/icm-architect).",
@@ -62,7 +77,7 @@
         "url": "https://github.com/RinDig"
       },
       "license": "MIT",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -71,7 +86,7 @@
     },
     {
       "source": "./",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "maestro",
@@ -92,7 +107,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -101,7 +116,7 @@
     },
     {
       "source": "./",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "online-multiplayer",
@@ -122,7 +137,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -132,12 +147,12 @@
     {
       "name": "ui-craft",
       "source": "./",
-      "description": "A checklist of UI/UX principles (motion, UX laws and psychology, focus, spacing, depth, color, forms, state, accessibility) for building and reviewing interfaces, plus suggested component and animation libraries.",
+      "description": "A checklist of UI/UX principles (motion, UX laws and psychology, focus, spacing, depth, color, forms, state, accessibility) for building and reviewing interfaces, plus suggested component and animation libraries and DESIGN.md style references.",
       "author": {
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -153,7 +168,7 @@
         "url": "https://github.com/heydamir"
       },
       "license": "CC-BY-4.0",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [

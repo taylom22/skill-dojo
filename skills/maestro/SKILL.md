@@ -60,6 +60,9 @@ automatically.
   agents, not for ordinary code changes.
 - **online-multiplayer** for netcode, servers, rooms and sync in a game or
   shared-state app; pair with ui-craft if lobby or game screens are built.
+- **game-style** for how a game in an era or art style (such as N64) looks,
+  plays and sounds. For menus and HUD in that game, let game-style set the look
+  and add ui-craft for usability.
 - **frugal-fleet** when the task is big enough to split across subagents
   or the user wants to save tokens. It is about how the work is staffed, so
   it can run alongside other skills: frugal-fleet plans the crew, and the
