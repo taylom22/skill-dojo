@@ -15,7 +15,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT AND CC-BY-4.0 AND CC0-1.0",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -24,7 +24,7 @@
     },
     {
       "source": "./",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "brag",
@@ -40,7 +40,7 @@
     },
     {
       "source": "./",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "frugal-fleet",
@@ -55,7 +55,22 @@
     },
     {
       "source": "./",
-      "version": "0.9.0",
+      "version": "0.10.0",
+      "repository": "https://github.com/taylom22/skill-dojo",
+      "strict": false,
+      "name": "game-design",
+      "description": "Designs and reviews how a game plays, teaches and guides. Centres on conveyance: teaching through play instead of tutorials, introducing mechanics safely and growing them, and leading players with landmarks. Also covers levels, worlds, enemies, difficulty, game feel, puzzles, rewards and playtesting.",
+      "author": {
+        "name": "Mason Taylor"
+      },
+      "license": "MIT",
+      "skills": [
+        "./skills/game-design"
+      ]
+    },
+    {
+      "source": "./",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "game-style",
@@ -77,7 +92,7 @@
         "url": "https://github.com/RinDig"
       },
       "license": "MIT",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -86,7 +101,7 @@
     },
     {
       "source": "./",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "maestro",
@@ -107,7 +122,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -116,7 +131,7 @@
     },
     {
       "source": "./",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "name": "online-multiplayer",
@@ -137,7 +152,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -152,7 +167,7 @@
         "name": "Mason Taylor"
       },
       "license": "MIT",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [
@@ -168,7 +183,7 @@
         "url": "https://github.com/heydamir"
       },
       "license": "CC-BY-4.0",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "repository": "https://github.com/taylom22/skill-dojo",
       "strict": false,
       "skills": [

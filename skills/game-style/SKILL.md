@@ -39,6 +39,9 @@ PS1, for example, are opposites in several ways.
 7. **Review in motion**, at the final resolution, from the gameplay camera. Use the
    pack's "What gives it away" list. Report *what's wrong → why → fix*, worst first.
 
+For level design, teaching mechanics, difficulty or anything else about how the game plays,
+also use the `game-design` skill if it is installed. The pack's budgets and look still apply.
+
 For a single asset or a quick question, do steps 1, 2 and 7 and skip the rest.
 
 ## Principles for any style
